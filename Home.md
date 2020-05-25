@@ -9,3 +9,4 @@ Please use alphabetical order.
 | Demo          | https://pytitiondemo.sionneau.net  | Yes but for demo only, do not put anything serious you don't wanna lose |
 | RAP           | https://petition.antipub.org  | No |
 | MySophia - atelier des communs | https://petitions.atelier-des-communs.fr | No |
+| Non aux JO | https://nonauxjo.org/ | No |
